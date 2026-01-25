@@ -1,0 +1,21 @@
+this one is fro binance data usinng API :
+https://www.youtube.com/watch?v=veiwVgssGlo
+
+below is for yahoo finace data :
+https://www.youtube.com/watch?v=p-QY7JNGD60&t=1120s
+
+this one also : for binace API 
+
+https://youtu.be/CRPhpxk7Rqc
+copying from below:
+https://www.youtube.com/watch?v=p-QY7JNGD60&t=1120s
+till 40:01 mints analysis if current year ie 2025
+
+all the kaggle notebook . with all the work i have done 
+https://www.kaggle.com/code/meetnagadia/bitcoin-price-prediction-using-lstm#8.-Conclusion
+
+ tranfromer bit coin 
+https://github.com/JanSchm/CapMarket/blob/master/bot_experiments/IBM_Transformer%2BTimeEmbedding.ipynb
+ljkdgj
+
+
